@@ -1,4 +1,7 @@
 
+https://www.evernote.com/shard/s103/sh/0dcaa647-07bb-4920-b32c-d89011a3a001/7ad9d6653b414e69
+
+
 There is now a pre-computed word sense inventory with context clues available at frink:/home/simon/wikidata/wiki-processed3-coocs-malt_deps-collapsed_preps-nounswc__w10000__s0__twf2__tw1000__tf2__LMI__r3__p1000-SimPruned__Clusters__e0__MCL__N100__n005__gamma1.4__loopGain0.0__100polysem-words__WithCoocs__twf2
 
 for the 100 words listed in frink:/home/simon/wikidata/100polysem-words
